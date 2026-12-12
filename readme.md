@@ -383,6 +383,7 @@ Other options:
 
 - [knowem](https://knowem.com/)
 - [instantusername](https://instantusername.com/#/)
+- [UserSearch](https://usersearch.com/) offers browser-based username checks and brings premium OSINT data from multiple providers into one platform. Some username checks need no account; full platform access requires an account and premium data is paid.
 
 ### Emails
 
