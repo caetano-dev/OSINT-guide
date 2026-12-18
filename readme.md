@@ -181,6 +181,7 @@ Other options:
 - [domaintools](https://whois.domaintools.com/)
 - [urlscan.io](https://urlscan.io/)
 - [viewdns.info](https://viewdns.info/) a lot of useful tools to analyze websites
+- [NetAPI](https://netapi.com/datasets-all-domains/) daily datasets of all registered domains with their nameservers, IP, registrar and WHOIS dates, useful to find the other websites on the same IP or nameserver
 - subfinder, assetfinder for finding subdomains. CLI.
 - Gowitness: CLI tool for taking screenshots of domains
 
